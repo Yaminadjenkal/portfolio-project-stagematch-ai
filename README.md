@@ -117,7 +117,6 @@ Database (PostgreSQL + Prisma)
 External Services:
 
 - France Travail API
-- Brevo API
 
 ---
 
